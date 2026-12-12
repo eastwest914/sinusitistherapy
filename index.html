@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Otolaryngologist &amp; Balloon Sinuplasty in Brooklyn, NY | Balloon Sinuplasty Specialist NYC</title>
+  <meta name="description" content="Board-focused Otolaryngologist and sinus care at Balloon Sinuplasty Specialist NYC in Brooklyn, NY. Balloon sinuplasty, chronic sinusitis therapy, and ENT care." />
+  <style>
+    :root {
+      --bg-page: #ffffff;
+      --bg-soft: #f7fafc;
+      --bg-card: #ffffff;
+      --text-main: #111827;
+      --text-muted: #4b5563;
+      --accent: #0f4c81;
+      --accent-dark: #09355c;
+      --border: #e5e7eb;
+      --link: #1d4ed8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+    }
+
+    a {
+      color: var(--link);
+      text-decoration: underline;
+    }
+
+    a:hover {
+      color: var(--accent-dark);
+    }
+
+    header {
+      background-color: var(--bg-page);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav-wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text-main);
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+
+    .brand img {
+      height: 46px;
+      width: auto;
+      border-radius: 6px;
+      object-fit: contain;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      font-size: 0.95rem;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--text-main);
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .hero {
+      padding: 48px 0 36px;
+      border-bottom: 1px solid var(--border);
+      background-color: var(--bg-page);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-size: 2.25rem;
+      line-height: 1.2;
+      color: var(--text-main);
+      margin-bottom: 16px;
+    }
+
+    h1 span {
+      color: var(--accent);
+    }
+
+    .hero p {
+      color: var(--text-muted);
+      margin-bottom: 14px;
+      font-size: 1.02rem;
+    }
+
+    .cta-row {
+      margin-top: 20px;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      background-color: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      padding: 12px 20px;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-dark);
+      color: #ffffff;
+    }
+
+    .btn-secondary {
+      display: inline-block;
+      background-color: var(--bg-soft);
+      color: var(--text-main);
+      border: 1px solid var(--border);
+      text-decoration: none;
+      padding: 12px 20px;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+
+    .hero-media img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      display: block;
+    }
+
+    section {
+      padding: 52px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section.alt-bg {
+      background-color: var(--bg-soft);
+    }
+
+    h2 {
+      font-size: 1.75rem;
+      line-height: 1.25;
+      color: var(--text-main);
+      margin-bottom: 14px;
+    }
+
+    .section-intro {
+      color: var(--text-muted);
+      max-width: 820px;
+      margin-bottom: 24px;
+    }
+
+    .services-list {
+      list-style: disc;
+      padding-left: 22px;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px 28px;
+      margin-bottom: 20px;
+    }
+
+    .services-list li {
+      color: var(--text-main);
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 20px;
+    }
+
+    .video-frame-wrap {
+      position: relative;
+      width: 100%;
+      padding-bottom: 56.25%;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background-color: var(--bg-card);
+    }
+
+    .video-frame-wrap iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .faq-item {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 18px 20px;
+    }
+
+    .faq-item h3 {
+      font-size: 1.08rem;
+      color: var(--text-main);
+      margin-bottom: 8px;
+    }
+
+    .faq-item p {
+      color: var(--text-muted);
+    }
+
+    .map-box iframe {
+      width: 100%;
+      height: 380px;
+      border: 0;
+      border-radius: 8px;
+    }
+
+    .contact-details p {
+      margin-bottom: 10px;
+      color: var(--text-main);
+    }
+
+    footer {
+      background-color: var(--bg-soft);
+      padding: 28px 0;
+      color: var(--text-muted);
+      font-size: 0.92rem;
+    }
+
+    @media (max-width: 860px) {
+      .hero-grid,
+      .two-col,
+      .services-list {
+        grid-template-columns: 1fr;
+      }
+
+      h1 {
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="#top">
+        <img
+          src="https://sa1s3optim.patientpop.com/640x/filters:format(webp)/sc-assets/prd/practices/2d165661-3878-4fe5-b9f5-9c0eb816b94c/m2stwqbbESH_CwjnS_NlecBX3i-suQjBOvNfKQx1m6SzaALJwR1TqcccJIUYjzTUGjG7dVvfQTpoFmQ9GIxAyO9wBHAkNQ.png"
+          alt="Balloon Sinuplasty Specialist NYC Logo"
+        />
+        <span>Balloon Sinuplasty Specialist NYC</span>
+      </a>
+      <nav aria-label="Primary Navigation">
+        <a href="#services">Our Services</a>
+        <a href="#video">Video Overview</a>
+        <a href="#why-choose">Why Choose Us</a>
+        <a href="#faqs">5 FAQs</a>
+        <a href="#about-otolaryngologist">About Our Otolaryngologist</a>
+        <a href="#contact">Contact Information</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Brooklyn, NY Sinus &amp; ENT Care</span>
+          <h1>Dedicated <span>Otolaryngologist</span> &amp; Sinus Care in Brooklyn</h1>
+          <p>
+            Ongoing sinus pressure, nasal congestion, and facial headaches can wear down your daily energy across New York City. At <strong>Balloon Sinuplasty Specialist NYC</strong>, we provide targeted evaluation and minimally invasive care led by an experienced <a href="https://www.newyorkentinstitute.com/about">Otolaryngologist</a>.
+          </p>
+          <p>
+            From conservative medical management to gentle <a href="https://www.newyorkentinstitute.com/service/balloon-sinuplasty">balloon sinuplasty</a>, we focus on clear diagnostics and practical relief so you can breathe comfortably at home and at work.
+          </p>
+          <div class="cta-row">
+            <a class="btn-primary" href="tel:6467776424">Call 646-777-6424</a>
+            <a class="btn-secondary" href="https://www.youtube.com/watch?v=D5SeRTEyCkc" target="_blank" rel="noopener">Watch Video on YouTube</a>
+            <a class="btn-secondary" href="https://www.google.com/maps?cid=7741968983126488012" target="_blank" rel="noopener">View Google Business Profile</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img
+            src="https://sa1s3optim.patientpop.com/640x/filters:format(webp)/assets/production/practices/8b681734dea0cbf9df8875b8eaa3770ebc1bf409/images/2496803.jpg"
+            alt="Balloon Sinuplasty Specialist NYC clinical sinus care in Brooklyn"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="alt-bg">
+      <div class="container">
+        <h2>Our Services</h2>
+        <p class="section-intro">
+          Every patient starts with a thorough evaluation so treatment matches the underlying cause of nasal or sinus symptoms. Our core clinical focus areas include:
+        </p>
+        <ul class="services-list">
+          <li><strong>Otolaryngologist Consultations:</strong> Comprehensive ear, nose, and throat evaluations for adults and families seeking clear answers on persistent nasal and sinus symptoms.</li>
+          <li><strong>Balloon Sinus Procedure &amp; Dilation:</strong> Minimally invasive <a href="https://www.newyorkentinstitute.com/service/balloon-sinuplasty">balloon sinuplasty</a> designed to gently widen blocked sinus drainage pathways without cutting or removing bone.</li>
+          <li><strong>Chronic Sinusitis Therapy:</strong> Step-by-step care plans for ongoing sinus inflammation, facial pressure, postnasal drip, and recurrent sinus infections.</li>
+          <li><strong>Balloon Sinuplasty Doctors Evaluation:</strong> Diagnostic review, including imaging when indicated, to determine whether in-office balloon dilation fits your anatomy and symptom history.</li>
+          <li><strong>ENT Doctors Nasal &amp; Airway Care:</strong> Targeted support for nasal obstruction, sinus headaches, and breathing difficulty tied to sinus congestion.</li>
+          <li><strong>Sinus Specialist Follow-Up &amp; Maintenance:</strong> Post-visit guidance and ongoing monitoring to help keep sinus passages draining clearly over time.</li>
+        </ul>
+        <p>
+          Explore full service information on the <a href="https://www.newyorkentinstitute.com/services">New York ENT Institute Services page</a> or review <a href="https://www.newyorkentinstitute.com/post/what-to-expect-during-and-after-balloon-sinuplasty">what to expect during and after balloon sinuplasty</a>.
+        </p>
+      </div>
+    </section>
+
+    <section id="video">
+      <div class="container two-col">
+        <div>
+          <h2>Sinus Care &amp; Balloon Sinuplasty Video</h2>
+          <p class="section-intro">
+            Watch <strong>Find Relief with Balloon Sinuplasty in Brooklyn, NY!</strong> to see how an <strong>Otolaryngologist</strong> evaluation and minimally invasive sinus care work for patients dealing with ongoing sinus symptoms in Brooklyn.
+          </p>
+          <p style="margin-bottom: 14px; color: var(--text-muted);">
+            Prefer viewing directly on YouTube? Open <a href="https://www.youtube.com/watch?v=D5SeRTEyCkc" target="_blank" rel="noopener">https://www.youtube.com/watch?v=D5SeRTEyCkc</a> or call our Brooklyn office at <strong>646-777-6424</strong> to schedule a consultation.
+          </p>
+        </div>
+        <div class="video-frame-wrap">
+          <iframe
+            src="https://www.youtube.com/embed/D5SeRTEyCkc"
+            title="Find Relief with Balloon Sinuplasty in Brooklyn, NY! | Ent Doctors | 646-777-6424"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen
+            loading="lazy"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section id="why-choose" class="alt-bg">
+      <div class="container two-col">
+        <div>
+          <h2>Why Choose Balloon Sinuplasty Specialist NYC?</h2>
+          <p class="section-intro">
+            Patients across Brooklyn and New York City look for an <strong>Otolaryngologist</strong> who listens carefully, explains options plainly, and avoids unnecessary steps.
+          </p>
+          <p style="margin-bottom: 14px; color: var(--text-muted);">
+            We start with conservative options whenever appropriate and reserve procedure recommendations for cases where they offer meaningful relief. When balloon sinuplasty is recommended, the goal is to restore natural sinus drainage while preserving healthy tissue.
+          </p>
+          <p style="color: var(--text-muted);">
+            Conveniently located at <strong>202 Quentin Rd, Suite 1, Brooklyn NY 11223</strong>, our office combines local accessibility with structured clinical care so you know what each step involves before moving forward.
+          </p>
+        </div>
+        <div class="card">
+          <h3 style="margin-bottom: 12px; color: var(--accent);">Patient-Focused Highlights</h3>
+          <ul style="padding-left: 20px; color: var(--text-muted); display: flex; flex-direction: column; gap: 10px;">
+            <li><strong>Targeted Otolaryngologist Expertise:</strong> Focused attention on sinus drainage, nasal airflow, and long-term comfort.</li>
+            <li><strong>Conservative-First Approach:</strong> Medical therapies and clear diagnostics before procedural recommendations.</li>
+            <li><strong>Tissue-Preserving Technique:</strong> Balloon dilation reshapes sinus openings gently rather than removing nasal bone.</li>
+            <li><strong>Brooklyn Office Access:</strong> Easy-to-reach address in Brooklyn with direct phone scheduling at <strong>646-777-6424</strong>.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    
+       <div class="iframe-container">
+                        <iframe src="https://newyorkentinstitutespecialist.blogspot.com/p/home.html
+" width="100%" height="600" frameborder="0"></iframe>
+                    </div>
+
+    <section id="faqs">
+      <div class="container">
+        <h2>5 FAQs</h2>
+        <p class="section-intro">
+          Common questions from patients considering an <strong>Otolaryngologist</strong> evaluation or balloon sinuplasty in Brooklyn.
+        </p>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>1. What does an Otolaryngologist treat?</h3>
+            <p>
+              An Otolaryngologist is a medical and surgical specialist focused on conditions of the ear, nose, throat, and related head and neck structures, including chronic sinusitis, nasal blockages, and sinus-related headaches.
+            </p>
+          </div>
+          <div class="faq-item">
+            <h3>2. How does a balloon sinus procedure work?</h3>
+            <p>
+              A small catheter with a tiny balloon is guided into the blocked sinus opening, gently inflated to widen the passageway, and then removed so natural drainage can resume without cutting or removing surrounding bone.
+            </p>
+          </div>
+          <div class="faq-item">
+            <h3>3. Who is a good candidate for chronic sinusitis therapy or balloon sinuplasty?</h3>
+            <p>
+              Patients with recurring or ongoing sinus pressure, congestion, or sinus infections that have not resolved with standard medical care may be evaluated to see if balloon dilation or continued therapy fits their needs.
+            </p>
+          </div>
+          <div class="faq-item">
+            <h3>4. How do I know if I need a sinus specialist?</h3>
+            <p>
+              If sinus congestion, facial pressure, or trouble breathing through your nose keeps returning or lasts for weeks at a time, an evaluation with a sinus specialist helps identify the root cause.
+            </p>
+          </div>
+          <div class="faq-item">
+            <h3>5. How can I schedule a visit in Brooklyn, NY?</h3>
+            <p>
+              Call <strong>Balloon Sinuplasty Specialist NYC</strong> at <a href="tel:6467776424">646-777-6424</a>, visit our office at <strong>202 Quentin Rd, Suite 1, Brooklyn NY 11223</strong>, or request an appointment through <a href="https://www.newyorkentinstitute.com/">newyorkentinstitute.com</a>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about-otolaryngologist" class="alt-bg">
+      <div class="container">
+        <h2>About Our Otolaryngologist</h2>
+        <p class="section-intro">
+          Care at <strong>Balloon Sinuplasty Specialist NYC</strong> is delivered in partnership with <a href="https://www.newyorkentinstitute.com/">New York ENT Institute</a>, where <a href="https://www.newyorkentinstitute.com/about">Dr. Raj Bhayani, MD</a> provides experienced ENT and sinus care for patients across Brooklyn and New York City.
+        </p>
+        <p style="margin-bottom: 14px; color: var(--text-muted);">
+          As a dedicated <strong>Otolaryngologist</strong>, Dr. Bhayani evaluates both everyday sinus complaints and persistent cases that require closer diagnostic review. Each visit emphasizes clear communication, individualized treatment planning, and practical follow-up care.
+        </p>
+        <p style="color: var(--text-muted);">
+          Whether you are seeking relief from chronic sinusitis or exploring minimally invasive sinus treatment options, our team aims to make every step straightforward and well-informed.
+        </p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container two-col">
+        <div class="contact-details">
+          <h2>Contact Information</h2>
+          <p class="section-intro" style="margin-bottom: 18px;">
+            Reach out to <strong>Balloon Sinuplasty Specialist NYC</strong> for appointments, directions, or questions about sinus and ENT care.
+          </p>
+          <p><strong>Business Name:</strong> Balloon Sinuplasty Specialist NYC</p>
+          <p><strong>Address:</strong> 202 Quentin Rd, Suite 1, Brooklyn NY 11223</p>
+          <p><strong>Phone:</strong> <a href="tel:6467776424">646-777-6424</a></p>
+          <p><strong>Website:</strong> <a href="https://www.newyorkentinstitute.com/" target="_blank" rel="noopener">https://www.newyorkentinstitute.com/</a></p>
+          <p><strong>Google Business Profile:</strong> <a href="https://www.google.com/maps?cid=7741968983126488012" target="_blank" rel="noopener">View Listing on Google Maps</a></p>
+          <p><strong>YouTube Video:</strong> <a href="https://www.youtube.com/watch?v=D5SeRTEyCkc" target="_blank" rel="noopener">https://www.youtube.com/watch?v=D5SeRTEyCkc</a></p>
+        </div>
+        <div class="map-box">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3029.0930325384525!2d-73.9787501!3d40.605771!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88164d669cd77cc5%3A0x6b70ffc57d58b3cc!2sBalloon%20Sinuplasty%20Specialist%20NYC!5e0!3m2!1sen!2s!4v1797041041001!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>
+        &copy; 2026 Balloon Sinuplasty Specialist NYC &middot; 202 Quentin Rd, Suite 1, Brooklyn NY 11223 &middot; <a href="tel:6467776424">646-777-6424</a> &middot; <a href="https://www.newyorkentinstitute.com/">newyorkentinstitute.com</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
